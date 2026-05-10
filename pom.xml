@@ -8,6 +8,24 @@
     <name>simple-calculator</name>
     <url>https://maven.apache.org</url>
 
+    <developers>
+        <developer>
+            <id>YC</id>
+            <name>Yadigar Camci</name>
+            <email>Yadigar.Camci@Student.htw-berlin.de</email>
+            <organization>X-CODE</organization>
+            <organizationUrl>http://www.example-C.com</organizationUrl>
+            <roles>
+                <role>architect</role>
+                <role>developer</role>
+            </roles>
+            <timezone>America/New_York</timezone>
+            <properties>
+                <picUrl>http://www.example.com/jdoe/pic</picUrl>
+            </properties>
+        </developer>
+    </developers>
+
     <!-- FIX 1: Set Java version and encoding -->
     <properties>
         <maven.compiler.source>11</maven.compiler.source>
