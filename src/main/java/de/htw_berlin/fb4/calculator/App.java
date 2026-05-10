@@ -2,6 +2,22 @@ package de.htw_berlin.fb4.calculator;
 import org.apache.commons.cli.*;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+
+/**
+ * The App class serves as the entry point for a command-line based calculator application.
+ * It processes command-line arguments to perform basic arithmetic operations such as addition,
+ * subtraction, multiplication, and division.
+ *
+ * The class utilizes Apache Commons CLI for parsing command-line arguments and SLF4J for logging.
+ * It interacts with the Calculator class to perform the specified operations.
+ *
+ * Usage:
+ * - Arguments must include the operation to perform ("op") and the two numbers ("a" and "b").
+ * - Supported operations are add, sub, mul, and div.
+ * - Help information is displayed if arguments are incomplete or invalid.
+ *
+ * @AI
+ */
 public class App {
     private static final Logger logger =
             LoggerFactory.getLogger(App.class);
@@ -14,8 +30,21 @@ public class App {
         options.addOption("a", true, "First number");
         options.addOption("b", true, "Second number");
         CommandLineParser parser = new DefaultParser();
+
+
         try {
             CommandLine cmd = parser.parse(options, args);
+
+            if (cmd.hasOption("h") || !cmd.hasOption("op") || !cmd.hasOption("a") || !cmd.hasOption("b")) {
+                System.out.println("Benutzung des Calculators:");
+                System.out.println("  -op <Operation>  Operationen: add, sub, mul, div");
+                System.out.println("  -a <Zahl>        Erste Zahl");
+                System.out.println("  -b <Zahl>        Zweite Zahl");
+                System.out.println("Beispiel: -op add -a 5 -b 3");
+                return;
+            }
+
+
             String operation = cmd.getOptionValue("op");
             double a = Double.parseDouble(cmd.getOptionValue("a"));
             double b = Double.parseDouble(cmd.getOptionValue("b"));
