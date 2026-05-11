@@ -7,9 +7,7 @@ package de.htw_berlin.fb4.calculator;
 public class Calculator {
 
     public double add(double firstNumber, double secondNumber) {
-        return firstNumber + secondNumber;
-    public double add(double a, double b) {
-        double result = a+b;
+        double result= firstNumber + secondNumber;
 
         return result;
     }
