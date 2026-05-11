@@ -1,5 +1,9 @@
 package de.htw_berlin.fb4.calculator;
 
+/**
+ * Experimental! A simple calculator that supports basic arithmetic operations.
+ */
+
 public class Calculator {
 
     public double add(double a, double b) {
