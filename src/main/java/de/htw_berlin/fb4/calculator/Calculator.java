@@ -6,8 +6,8 @@ package de.htw_berlin.fb4.calculator;
 
 public class Calculator {
 
-    public double add(double a, double b) {
-        return a + b;
+    public double add(double firstNumber, double secondNumber) {
+        return firstNumber + secondNumber;
     }
     public double subtract(double a, double b) {
         return a - b;
